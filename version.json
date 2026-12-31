@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "app": "detective-room",
+  "version": "2.1.0",
+  "build": 3,
+  "date": "2026-12-31",
+  "minShell": 1,
+  "notes": [
+    "آپدیت آنلاین بازی بدون نصب دوباره‌ی APK",
+    "اجرای آفلاین، پشتیبان‌گیری و بازگشت به نسخه‌ی قبل",
+    "رفع گیر کردن روی لودینگ (کتابخونه‌ها داخل خود بازی‌ان)"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "size": 4140,
+      "sha256": "0cf397605100f4ac26fdbf52d2217892360cbfc8e2e536ff45b26b2d80228a74"
+    },
+    {
+      "path": "css/style.css",
+      "size": 7666,
+      "sha256": "762f13a5e331e35c79f9c67b70d2063b7b2d08f953c8a4cd9b78cc1ca87ef072"
+    },
+    {
+      "path": "css/font.css",
+      "size": 148307,
+      "sha256": "eefc50f2916b851ee311e100c69cfccf3ad2eebf5831859db79815e41cb9bad3"
+    },
+    {
+      "path": "js/vendor.js",
+      "size": 779632,
+      "sha256": "95125ca65833325dc251adc1ea819a7b792ee545b5f19b1e7878b35d4934495a"
+    },
+    {
+      "path": "js/game.js",
+      "size": 112496,
+      "sha256": "c444f15e294351c8d15f419058820833fb8fbcb283ee2ba7f49e4c543217a314"
+    }
+  ]
+}
