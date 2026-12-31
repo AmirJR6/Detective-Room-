@@ -1,20 +1,18 @@
 {
   "schema": 1,
   "app": "detective-room",
-  "version": "2.2.0",
-  "build": 4,
+  "version": "2.2.1",
+  "build": 5,
   "date": "2026-12-31",
   "minShell": 1,
   "notes": [
-    "سه مرحله‌ی تازه: قطار شبانه، فانوس دریایی و عمارت سایه",
-    "معماهای جدید: چیدن چمدان‌ها، پیمانه‌ها، آینه‌ها، زنگ‌ها و مربع جادویی",
-    "ادامه‌ی داستان «سایه» بعد از مرحله‌ی ۳"
+    "آدرس تازه‌ی بازی: otagh-karagah.github.io"
   ],
   "files": [
     {
       "path": "index.html",
-      "size": 4180,
-      "sha256": "871fbd2c9c1a24d011d2992ff6aedefb061184d4822b3f1fb7c26b00dae14906"
+      "size": 3915,
+      "sha256": "f5869b8b44d72ae9d61d4d9e5f900e4b711e61c2d8816da4b577796bf0543c8b"
     },
     {
       "path": "css/style.css",
@@ -33,8 +31,8 @@
     },
     {
       "path": "js/game.js",
-      "size": 154447,
-      "sha256": "bb9cbc0ba22a190c2620ac01dab32741928db7916374cf40fb548cf62ad02c46"
+      "size": 154479,
+      "sha256": "e919df22098250b41b9231941b69ae6daf7fb5ac6b2ecd54ab720843ef9aa0be"
     }
   ]
 }
